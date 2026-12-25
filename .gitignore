@@ -221,3 +221,67 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+@{FullName=D:\Projects\-documind-ai\data\documents\ai.pdf; Length@
+
+# Python virtual environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local PDF documents
+data/documents/*
+!data/documents/.gitkeep
+
+# Generated indexes and embeddings
+data/processed/*
+!data/processed/.gitkeep
+@=}
+@{FullName=D:\Projects\-documind-ai\data\documents\sample.pdf; Length@
+
+# Python virtual environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local PDF documents
+data/documents/*
+!data/documents/.gitkeep
+
+# Generated indexes and embeddings
+data/processed/*
+!data/processed/.gitkeep
+@=}
+@{FullName=D:\Projects\-documind-ai\data\processed\chunks.json; Length@
+
+# Python virtual environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local PDF documents
+data/documents/*
+!data/documents/.gitkeep
+
+# Generated indexes and embeddings
+data/processed/*
+!data/processed/.gitkeep
+@=}
+@{FullName=D:\Projects\-documind-ai\data\processed\embeddings.npy; Length@
+
+# Python virtual environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local PDF documents
+data/documents/*
+!data/documents/.gitkeep
+
+# Generated indexes and embeddings
+data/processed/*
+!data/processed/.gitkeep
+@=}
